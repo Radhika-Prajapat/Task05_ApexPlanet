@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo List</title>
+    <link rel="stylesheet" href="todo.css">
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <header>
+        <div id="navbar"></div>
+    </header>
+    <main>
+        <div class="todo-container">
+
+        <h1>📋 ToDo List</h1>
+
+        <input type="text" id="taskInput" placeholder="Enter Task">
+
+        <input type="date" id="taskDate">
+
+        <label>Start Time</label>
+        <div class="time-box">
+            <input type="time" id="startTime">
+        
+
+        <label>End Time</label>
+        <div class="time-box">
+            <input type="time" id="endTime">
+        
+
+    </div>
+
+    <div class="btns">
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+        <button onclick="openTasks()">
+            📋 Your Tasks
+        </button>
+
+    </div>
+
+    </div>
+    </main>
+    <footer>
+        <div id="footer"></div>
+        <script src="todo.js"></script>
+        <script src="common.js"></script>
+    </footer>
+
+</body>
+</html>

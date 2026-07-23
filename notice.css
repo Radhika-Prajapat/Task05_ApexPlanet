@@ -1,0 +1,111 @@
+.notes-container{
+    width:700px;
+    margin:80px auto;
+    padding:40px;
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.3);
+
+    border:1px solid rgba(255,255,255,0.2);
+}
+.notes-container h1{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+#noteTitle,
+#noteText{
+    width:100%;
+    padding:18px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.15);
+    color:white;
+
+    font-size:17px;
+    margin-bottom:20px;
+}
+
+#noteTitle::placeholder,
+#noteText::placeholder{
+    color:#ddd;
+}
+
+
+.notes-container button{
+    background:#1e3a8a;
+    color:white;
+
+    border:none;
+    padding:12px 30px;
+
+    border-radius:12px;
+    cursor:pointer;
+
+    font-size:16px;
+    transition:0.3s;
+}
+
+.notes-container button:hover{
+    transform:scale(1.05);
+    background:#2563eb;
+}
+
+
+body{
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #312e81
+        );
+}
+
+body.dark{
+    background:#0f172a;
+    color:white;
+}
+
+body.dark .notes-container{
+    background:#1e293b;
+    color:white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.5);
+}
+
+body.dark .notes-container h1{
+    color:white;
+}
+
+body.dark input,
+body.dark textarea{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+
+body.dark input::placeholder,
+body.dark textarea::placeholder{
+    color:#cbd5e1;
+}
+
+body.dark .notes-container button{
+    background:#2563eb;
+    color:white;
+}
+
+body.dark .notes-container button:hover{
+    background:#3b82f6;
+}

@@ -1,0 +1,47 @@
+
+/* Navbar */
+
+nav{
+    background:#1e3a8a;
+    color:white;
+    padding:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#themeBtn{
+    background : white;
+    color:black;
+ }
+
+
+
+.home-btn{
+    text-align:center;
+    margin:40px 0;
+}
+
+.home-btn a{
+    background:#1e3a8a;
+    color:white;
+    text-decoration:none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.home-btn a:hover{
+    background:#0f245e;
+}
+
+
